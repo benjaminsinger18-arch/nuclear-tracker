@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-23",
+ "fetchedAt": "2026-12-24",
  "companies": {
   "OKLO": {
    "name": "Oklo Inc.",
@@ -3564,8 +3564,8 @@
     "asOf": "2026-11-04"
    },
    "price": {
-    "val": 20.2,
-    "asOf": "2026-12-23"
+    "val": 20.79,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -7358,8 +7358,8 @@
    },
    "shares": null,
    "price": {
-    "val": 2.73,
-    "asOf": "2026-12-23"
+    "val": 2.99,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -8228,8 +8228,8 @@
    },
    "shares": null,
    "price": {
-    "val": 9.855,
-    "asOf": "2026-12-23"
+    "val": 11.03,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -11202,8 +11202,8 @@
     "asOf": "2026-11-23"
    },
    "price": {
-    "val": 7.455,
-    "asOf": "2026-12-23"
+    "val": 8.065,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -12948,8 +12948,8 @@
     "asOf": "2026-11-06"
    },
    "price": {
-    "val": 2.75,
-    "asOf": "2026-12-23"
+    "val": 2.835,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -14076,8 +14076,8 @@
     "asOf": "2026-11-13"
    },
    "price": {
-    "val": 1.88,
-    "asOf": "2026-12-23"
+    "val": 1.95,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -16776,8 +16776,8 @@
     "asOf": "2026-10-30"
    },
    "price": {
-    "val": 2.995,
-    "asOf": "2026-12-23"
+    "val": 3.015,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -20717,8 +20717,8 @@
     "asOf": "2022-03-01"
    },
    "price": {
-    "val": 77.07,
-    "asOf": "2026-12-23"
+    "val": 79.891,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -20805,7 +20805,7 @@
    }
   },
   "BWXT": {
-   "name": "BWX TECHNOLOGIES, INC.",
+   "name": "BWX Technologies, Inc.",
    "cik": "0001486957",
    "facts": {
     "CashAndCashEquivalentsAtCarryingValue": [
@@ -24615,8 +24615,8 @@
     "asOf": "2026-10-30"
    },
    "price": {
-    "val": 139.365,
-    "asOf": "2026-12-23"
+    "val": 140.98,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -28270,10 +28270,17 @@
     "asOf": "2026-11-16"
    },
    "price": {
-    "val": 2.845,
-    "asOf": "2026-12-23"
+    "val": 2.635,
+    "asOf": "2026-12-24"
    },
    "events": [
+    {
+     "date": "2026-12-23",
+     "items": [
+      "Shareholder vote"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526508733/aspi-20261221.htm"
+    },
     {
      "date": "2026-12-21",
      "items": [
@@ -28308,13 +28315,6 @@
       "Investor update"
      ],
      "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526483013/aspi-20261201.htm"
-    },
-    {
-     "date": "2026-10-26",
-     "items": [
-      "Investor update"
-     ],
-     "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526431084/aspi-20261026.htm"
     }
    ],
    "federal": {
@@ -28942,8 +28942,8 @@
    },
    "shares": null,
    "price": {
-    "val": 7.649,
-    "asOf": "2026-12-23"
+    "val": 7.8,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
@@ -31589,8 +31589,8 @@
     "asOf": "2026-10-28"
    },
    "price": {
-    "val": 3.38,
-    "asOf": "2026-12-23"
+    "val": 3.59,
+    "asOf": "2026-12-24"
    },
    "events": [
     {
