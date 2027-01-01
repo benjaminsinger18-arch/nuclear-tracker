@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31",
+ "fetchedAt": "2027-01-01",
  "companies": {
   "OKLO": {
    "name": "Oklo Inc.",
@@ -3564,7 +3564,7 @@
     "asOf": "2026-11-04"
    },
    "price": {
-    "val": 18.81,
+    "val": 19.24,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -7358,7 +7358,7 @@
    },
    "shares": null,
    "price": {
-    "val": 2.752,
+    "val": 2.86,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -8228,7 +8228,7 @@
    },
    "shares": null,
    "price": {
-    "val": 10.3,
+    "val": 10.34,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -11202,7 +11202,7 @@
     "asOf": "2026-11-23"
    },
    "price": {
-    "val": 7.41,
+    "val": 7.74,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -12948,7 +12948,7 @@
     "asOf": "2026-11-06"
    },
    "price": {
-    "val": 2.475,
+    "val": 2.55,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -14076,7 +14076,7 @@
     "asOf": "2026-11-13"
    },
    "price": {
-    "val": 1.835,
+    "val": 1.82,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -16776,7 +16776,7 @@
     "asOf": "2026-10-30"
    },
    "price": {
-    "val": 2.49,
+    "val": 2.6,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -20717,7 +20717,7 @@
     "asOf": "2022-03-01"
    },
    "price": {
-    "val": 74.565,
+    "val": 75.8,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -24615,7 +24615,7 @@
     "asOf": "2026-10-30"
    },
    "price": {
-    "val": 134.37,
+    "val": 137.6,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -28270,10 +28270,17 @@
     "asOf": "2026-11-16"
    },
    "price": {
-    "val": 2.193,
+    "val": 2.2,
     "asOf": "2026-12-31"
    },
    "events": [
+    {
+     "date": "2026-12-31",
+     "items": [
+      "Material agreement"
+     ],
+     "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007858/aspi_8k.htm"
+    },
     {
      "date": "2026-12-23",
      "items": [
@@ -28308,13 +28315,6 @@
       "Other event"
      ],
      "url": "https://www.sec.gov/Archives/edgar/data/1921865/000147793226007355/aspi_8k.htm"
-    },
-    {
-     "date": "2026-12-01",
-     "items": [
-      "Investor update"
-     ],
-     "url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526483013/aspi-20261201.htm"
     }
    ],
    "federal": {
@@ -28942,7 +28942,7 @@
    },
    "shares": null,
    "price": {
-    "val": 7.09,
+    "val": 7.18,
     "asOf": "2026-12-31"
    },
    "events": [
@@ -31589,7 +31589,7 @@
     "asOf": "2026-10-28"
    },
    "price": {
-    "val": 3.615,
+    "val": 3.63,
     "asOf": "2026-12-31"
    },
    "events": [
